@@ -14,4 +14,13 @@ moov ✅|
  | | | elst |
  | | mdia |
  | | | mdhd |
- 
+ | | | hdlr |
+ | | | minf |
+ | | | | vmhd |
+ | | | | smhd |
+ | | | | hmhd |
+ | | | | nmhd |
+ | | | | dinf |
+ | | | | | dref |
+ | | | | stbl |
+ | | | | | stsd |

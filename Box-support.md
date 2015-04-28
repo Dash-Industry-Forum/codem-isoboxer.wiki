@@ -24,3 +24,79 @@ moov ✅|
  | | | | | dref |
  | | | | stbl |
  | | | | | stsd |
+ | | | | | stss |
+ | | | | | ctts |
+ | | | | | cslg |
+ | | | | | stsc |
+ | | | | | stsz |
+ | | | | | stz2 |
+ | | | | | stco |
+ | | | | | co64 |
+ | | | | | stss |
+ | | | | | stsh |
+ | | | | | padb |
+ | | | | | stdp |
+ | | | | | sdtp |
+ | | | | | sbgp |
+ | | | | | sgpd |
+ | | | | | subs |
+ | | | | | saiz |
+ | | | | | saio |
+ | | udta |
+ | mvex |
+ | | mehd |
+ | | trex |
+ | | leva |
+moof ✅|
+ | mfhd ✅|
+ | traf ✅|
+ | | tfhd ✅|
+ | | trun ✅|
+ | | sbgp |
+ | | sgpd |
+ | | subs |
+ | | subs |
+ | | saiz |
+ | | saio |
+ | | tfdt |
+mfra |
+ | tfra |
+ | mfro |
+mdat ✅|
+free ✅|
+skip ✅|
+ | udta |
+ | | cprt |
+ | | tsel |
+ | | strk |
+ | | | stri |
+ | | | strd |
+meta |
+ | hdlr |
+ | dinf ✅|
+ | | dref |
+ | iloc |
+ | ipro |
+ | | sinf ✅|
+ | | | frma |
+ | | | schm |
+ | | | schi |
+ | iinf |
+ | xml |
+ | bxml |
+ | pitm |
+ | fiin |
+ | | paen |
+ | | | fire |
+ | | | fpar |
+ | | | fecr |
+ | | segr |
+ | | gitn |
+ | idat |
+ | iref |
+meco |
+ | mere |
+styp ✅|
+sidx ✅|
+ssix |
+prft |

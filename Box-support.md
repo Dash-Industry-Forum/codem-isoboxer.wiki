@@ -10,19 +10,19 @@ moov ✅|
  | | tkhd ✅|
  | | tref ✅|
  | | trgr |
- | | edts |
+ | | edts ✅ |
  | | | elst |
- | | mdia |
- | | | mdhd |
+ | | mdia ✅|
+ | | | mdhd ✅|
  | | | hdlr |
- | | | minf |
+ | | | minf ✅|
  | | | | vmhd |
  | | | | smhd |
  | | | | hmhd |
  | | | | nmhd |
- | | | | dinf |
+ | | | | dinf ✅ |
  | | | | | dref |
- | | | | stbl |
+ | | | | stbl ✅|
  | | | | | stsd |
  | | | | | stss |
  | | | | | ctts |
@@ -43,7 +43,7 @@ moov ✅|
  | | | | | saiz |
  | | | | | saio |
  | | udta |
- | mvex |
+ | mvex ✅|
  | | mehd |
  | | trex |
  | | leva |
@@ -58,17 +58,17 @@ moof ✅|
  | | subs |
  | | saiz |
  | | saio |
- | | tfdt |
-mfra |
+ | | tfdt ✅|
+mfra ✅|
  | tfra |
  | mfro |
 mdat ✅|
 free ✅|
 skip ✅|
- | udta |
+ | udta ✅|
  | | cprt |
  | | tsel |
- | | strk |
+ | | strk ✅|
  | | | stri |
  | | | strd |
 meta |
@@ -94,7 +94,7 @@ meta |
  | | gitn |
  | idat |
  | iref |
-meco |
+meco ✅|
  | mere |
 styp ✅|
 sidx ✅|

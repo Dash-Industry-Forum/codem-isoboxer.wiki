@@ -14,7 +14,7 @@ moov ✅|
  | | | elst |
  | | mdia ✅|
  | | | mdhd ✅|
- | | | hdlr |
+ | | | hdlr ✅|
  | | | minf ✅|
  | | | | vmhd |
  | | | | smhd |
@@ -72,7 +72,7 @@ skip ✅|
  | | | stri |
  | | | strd |
 meta |
- | hdlr |
+ | hdlr ✅|
  | dinf ✅|
  | | dref |
  | iloc |

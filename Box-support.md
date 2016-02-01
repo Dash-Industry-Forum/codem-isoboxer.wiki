@@ -106,3 +106,19 @@ prft |
 |------|
 | emsg ✅|
 | pcrb |
+
+## ISO/IEC 14496-30:2014 (Timed text and other visual overlays in ISOBMFF)
+
+|      |
+|------|
+| vttC ✅|
+| vttc ✅|
+| vtte ✅|
+| vlab ✅|
+| payl ✅|
+| wvtt |
+| vsid |
+| ctim |
+| iden |
+| sttg |
+| vtta |

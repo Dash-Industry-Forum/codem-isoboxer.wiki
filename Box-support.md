@@ -23,7 +23,7 @@ moov ✅|
  | | | | dinf ✅ |
  | | | | | dref |
  | | | | stbl ✅|
- | | | | | stsd |
+ | | | | | stsd ✅|
  | | | | | stss |
  | | | | | ctts |
  | | | | | cslg |
@@ -44,8 +44,8 @@ moov ✅|
  | | | | | saio |
  | | udta ✅|
  | mvex ✅|
- | | mehd |
- | | trex |
+ | | mehd ✅|
+ | | trex ✅|
  | | leva |
 moof ✅|
  | mfhd ✅|
@@ -59,8 +59,8 @@ moof ✅|
  | | saio |
  | | tfdt ✅|
 mfra ✅|
- | tfra |
- | mfro |
+ | tfra ✅|
+ | mfro ✅|
 mdat ✅|
 free ✅|
 skip ✅|

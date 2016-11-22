@@ -39,7 +39,7 @@ moov ✅|
  | | | | | sdtp |
  | | | | | sbgp |
  | | | | | sgpd |
- | | | | | subs |
+ | | | | | subs ✅|
  | | | | | saiz |
  | | | | | saio |
  | | udta ✅|
@@ -54,7 +54,7 @@ moof ✅|
  | | trun ✅|
  | | sbgp |
  | | sgpd |
- | | subs |
+ | | subs ✅|
  | | saiz |
  | | saio |
  | | tfdt ✅|

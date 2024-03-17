@@ -1,5 +1,5 @@
 ## ISO/IEC 14496-12:2012 (ISO base media file format)
-
+```
      |      |      |      |      |     |
 -----|------|------|------|------|-----|
 ftyp ✅|
@@ -99,16 +99,20 @@ styp ✅|
 sidx ✅|
 ssix ✅|
 prft |
+```
 
 ## ISO/IEC 23009-1:2014(E) (Media presentation description and segment formats)
 
+```
 |      |
 |------|
 | emsg ✅|
 | pcrb |
+```
 
 ## ISO/IEC 14496-30:2014 (Timed text and other visual overlays in ISOBMFF)
 
+```
 |      |
 |------|
 | vttC ✅|
@@ -122,8 +126,12 @@ prft |
 | iden |
 | sttg |
 | vtta |
+```
 
 ## ISO/IEC 14496-15:2014 (Carriage of network abstraction layer (NAL) unit structured video in ISO base media file format)
+
+```
 |      |
 |------|
 | avc1 ✅|
+```
